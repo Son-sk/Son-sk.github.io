@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://son-sk.github.io/todak-english/sitemap.xml
+Sitemap: https://son-sk.github.io/saessakbyeol/sitemap.xml
